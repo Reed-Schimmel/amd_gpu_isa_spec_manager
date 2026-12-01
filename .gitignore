@@ -46,3 +46,9 @@ cmake_install.cmake
 # Directories
 build/linux/
 build/windows/
+
+# Local AMD ISA reference materials (downloaded separately; see references/README.md)
+references/pdfs/
+references/xmls/
+references/*.zip
+documentation/vega/*.pdf
