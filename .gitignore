@@ -52,3 +52,6 @@ references/pdfs/
 references/xmls/
 references/*.zip
 documentation/vega/*.pdf
+
+# Local agent workspace & scratchpad notes
+.opencode/
